@@ -1,44 +1,41 @@
 # Lekhasree C — Portfolio
 
-Personal portfolio website showcasing my education, skills, and projects as an MCA graduate and aspiring Software Developer.
+Personal portfolio website of **Lekhasree C**, MCA Graduate and aspiring Software Developer.
 
-🔗 **Live site:** https://lekhasreec.github.io
+🔗 **Live site:** https://lekhasreec.github.io/-lekhasreec.github.io-/
 
 ## About
 
-This portfolio includes:
-- **About** — background and interests
-- **Skills** — Python, C, C++, SQL, and core CS fundamentals
-- **Projects** — Academic Project Approval Workflow (presented as a paper at NCAAIT'26) and Agriculture Seeds Management System
-- **Education** — academic timeline from SSLC to MCA
-- **Certifications** — courses and workshops completed
-- **Contact** — email, GitHub, LinkedIn, and a downloadable resume
+MCA graduate (8.85 CGPA) with a foundation in Python, C, C++ and databases, hands-on experience evaluating AI-generated content, and a paper presented at a national conference (NCAAIT'26). Open to Software Developer roles and content evaluation / AI data quality roles.
+
+## What's inside
+
+- **About**: background and interests
+- **Skills**: programming languages, databases and tools, core concepts, research and evaluation, soft skills
+- **Experience**: Freelance AI Data Evaluator at Innodata Inc. (Sep 2026 – Dec 2026)
+- **Projects**:
+  - Academic Project Approval Workflow
+  - Student Attendance & Marks Management System
+- **Education**: MCA, B.Sc. CS, HSC, SSLC
+- **Certifications & Workshops**
+- **Contact** and downloadable resume
 
 ## Built with
 
-- HTML5 & CSS3 (no framework)
-- Vanilla JavaScript (for the light/dark mode toggle)
-- Hosted free on GitHub Pages
+- HTML, CSS and JavaScript (single-page static site)
+- Light / dark theme toggle
+- Hosted on GitHub Pages
 
-## Files
+## Project structure
 
-| File | Description |
-|---|---|
-| `index.html` | The portfolio site itself |
-| `Lekhasree_C_Resume.pdf` | Downloadable resume (linked from the site) |
-
-## Run locally
-
-Clone this repo and open `index.html` directly in a browser — no build step needed.
-
-```bash
-git clone https://github.com/lekhasreec/lekhasreec.github.io.git
-cd lekhasreec.github.io
-open index.html
+```
+├── index.html                 # Portfolio page
+├── Lekhasree_C_Resume.pdf     # Downloadable resume
+└── README.md
 ```
 
 ## Contact
 
-- Email: lekhasreec295@gmail.com
-- GitHub: [github.com/lekhasreec](https://github.com/lekhasreec)
-- LinkedIn: [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile) <!-- EDIT: replace with your actual LinkedIn URL -->
+- 📧 lekhasreec295@gmail.com
+- 💼 [LinkedIn](https://linkedin.com/in/lekhasree-c)
+- 🐙 [GitHub](https://github.com/lekhasreec)
